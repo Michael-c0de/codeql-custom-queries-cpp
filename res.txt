@@ -1,0 +1,19 @@
+«
+1
+/ 1
+»
+example.ql on ffmpeg - finished in 334 seconds (9 results) [2026/7/7 16:19:32]
+Open example.ql
+
+#select
+9 results
+#
+1	... = ...	packet-size-derived value 'frames' reaches 32-bit multiplication in assignment RHS without prior if guard. mul='... * ...', assign='... = ...'
+2	... = ...	packet-size-derived value '... - ...' reaches 32-bit multiplication in assignment RHS without prior if guard. mul='... * ...', assign='... = ...'
+3	... = ...	packet-size-derived value 'buf_size' reaches 32-bit multiplication in assignment RHS without prior if guard. mul='... * ...', assign='... = ...'
+4	... = ...	packet-size-derived value 'size' reaches 32-bit multiplication in assignment RHS without prior if guard. mul='... * ...', assign='... = ...'
+5	... = ...	packet-size-derived value 'buf_size' reaches 32-bit multiplication in assignment RHS without prior if guard. mul='... * ...', assign='... = ...'
+6	... = ...	packet-size-derived value 'nb_frames' reaches 32-bit multiplication in assignment RHS without prior if guard. mul='... * ...', assign='... = ...'
+7	... = ...	packet-size-derived value 'nframes' reaches 32-bit multiplication in assignment RHS without prior if guard. mul='... * ...', assign='... = ...'
+8	... = ...	packet-size-derived value '... / ...' reaches 32-bit multiplication in assignment RHS without prior if guard. mul='... * ...', assign='... = ...'
+9	... = ...	packet-size-derived value 'buf_size' reaches 32-bit multiplication in assignment RHS without prior if guard. mul='... * ...', assign='... = ...'
